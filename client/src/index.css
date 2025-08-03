@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* input css */
+.input {
+  @apply w-full px-3 py-2 border rounded focus:outline-none focus:ring focus:ring-blue-500;
+}
+
+.btn {
+  @apply font-medium transition duration-200;
+}
